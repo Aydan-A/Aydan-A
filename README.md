@@ -1,9 +1,12 @@
+<div align="center">
+
 # Hey there! I'm Aydan
 
 ### Shopify Front-End Developer 🌍
 
 I turn Shopify ideas into revenue-ready stores through clean code, thoughtful UX, and engaging interactions.
 
+</div>
 
 ## 🛠️ Tech Stack
 
