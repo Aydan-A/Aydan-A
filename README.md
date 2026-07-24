@@ -1,55 +1,15 @@
 <div align="center">
 
-# Hey there! I'm Aydan 👋
+# Hey there! I'm Aydan
 
-### Shopify Front-End Developer 🌍
+### Shopify Front-End Developer 🌍🇨🇦
 
-I build custom Shopify storefronts where clean code, thoughtful UX and a little animation come together.
-
-Based in Toronto, Canada 🇨🇦
+I turn Shopify ideas into revenue-ready stores with clean code, thoughtful UX, and a little animation.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aydan_Abbasli-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/aydan-abbasli)
 [![Profile Views](https://komarev.com/ghpvc/?username=aydan-abbasli\&style=for-the-badge\&color=blueviolet)](https://github.com/aydan-abbasli)
 
-<img width="280" alt="NUX Octodex" src="https://github.com/user-attachments/assets/34827a26-5c6f-46d3-afba-5e316f6d8779" />
-
 </div>
-
----
-
-## 👀 About Me
-
-```javascript
-const aydan = {
-  role: "Shopify Front-End Developer",
-  location: "Toronto, Canada 🇨🇦",
-
-  skills: [
-    "Shopify",
-    "Liquid",
-    "JavaScript",
-    "HTML",
-    "CSS",
-    "GraphQL",
-    "Figma"
-  ],
-
-  superpower:
-    "Turning Figma designs into responsive Shopify experiences ✨",
-
-  shopify:
-    "Custom themes, sections, storefront features and UX improvements 🛍️",
-
-  currently:
-    "Learning more about Shopify app development and performance optimization 🚀",
-
-  funFact:
-    "I picked up a new language in just a few months of travel 🌍",
-
-  contact:
-    "linkedin.com/in/aydan-abbasli"
-};
-```
 
 ---
 
@@ -70,67 +30,35 @@ const aydan = {
 
 ---
 
-## 🛍️ What I Build
-
-* Custom Shopify themes and theme sections
-* Responsive landing pages and product pages
-* Cart features and storefront interactions
-* Metafields and dynamic product content
-* Shopify Admin API and GraphQL integrations
-* UX, accessibility and mobile improvements
-* Storefront performance optimizations
-* Figma-to-Shopify development
-
----
-
-## 🚀 Featured Shopify Work
-
-### Custom Shopify Theme
-
-A Shopify theme project with reusable Liquid sections, configurable theme settings and responsive storefront layouts.
-
-**Built with:** Liquid, JavaScript, HTML, CSS and Shopify CLI
-**Repository:** [View project](YOUR-REPOSITORY-LINK)
-
-### Custom Cart Experience
-
-A custom cart feature that updates products, quantities and cart content without requiring a page refresh.
-
-**Built with:** JavaScript, Shopify Cart API, Liquid and CSS
-**Repository:** [View project](YOUR-REPOSITORY-LINK)
-
-### Product Recommendation Feature
-
-A custom Shopify feature that connects products with relevant accessories and complementary items.
-
-**Built with:** Liquid, metafields, JavaScript and GraphQL
-**Repository:** [View project](YOUR-REPOSITORY-LINK)
-
----
-
-## ⚡ Fun Fact
+## 🛍️ What I Do
 
 <div align="center">
 
-> I once picked up a new language in just a few months of travel.
+**🛠️ BUILD**
 
-My keyboard may be multilingual too 🌐
+![Shopify Migration](https://img.shields.io/badge/Shopify_Migration-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
+![Themes From Scratch](https://img.shields.io/badge/Themes_From_Scratch-95BF47?style=for-the-badge&logo=shopify&logoColor=white)
+![Theme Customization](https://img.shields.io/badge/Theme_Customization-5E8E3E?style=for-the-badge&logo=shopify&logoColor=white)
+![Custom Sections](https://img.shields.io/badge/Custom_Sections-008060?style=for-the-badge&logo=shopify&logoColor=white)
+![Custom Features](https://img.shields.io/badge/Custom_Features-0175C2?style=for-the-badge&logo=javascript&logoColor=white)
+![Cart Functionality](https://img.shields.io/badge/Cart_Functionality-5C6AC4?style=for-the-badge&logo=shopify&logoColor=white)
+![Product & Collection Pages](https://img.shields.io/badge/Product_%26_Collection_Pages-007ACC?style=for-the-badge&logo=shopify&logoColor=white)
+![Metafields & Metaobjects](https://img.shields.io/badge/Metafields_%26_Metaobjects-6F42C1?style=for-the-badge&logo=shopify&logoColor=white)
+![API Integrations](https://img.shields.io/badge/API_Integrations-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 
-![Travel](https://media.giphy.com/media/l0HlBO7eyXzSZkJri/giphy.gif)
+**🎨 DESIGN**
+
+![UX/UI Design](https://img.shields.io/badge/UX%2FUI_Design-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Landing Pages](https://img.shields.io/badge/Landing_Pages-FF6B6B?style=for-the-badge&logoColor=white)
+![Figma to Shopify](https://img.shields.io/badge/Figma_to_Shopify-A259FF?style=for-the-badge&logo=figma&logoColor=white)
+
+**📈 OPTIMIZE**
+
+![Storefront Audit](https://img.shields.io/badge/Storefront_Audit-6C63FF?style=for-the-badge&logoColor=white)
+![Performance Optimization](https://img.shields.io/badge/Performance_Optimization-F9A825?style=for-the-badge&logo=lighthouse&logoColor=white)
+![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
 
 </div>
-
----
-
-## 🌱 Currently Exploring
-
-* Advanced Shopify theme architecture
-* Shopify app development
-* Storefront performance
-* Creative CSS animations
-* Better ways to connect UX and development
-
----
 
 ## 📫 Let's Connect
 
@@ -138,13 +66,8 @@ My keyboard may be multilingual too 🌐
 
 Got a Shopify idea, storefront challenge or interesting project?
 
-Let’s turn it into something useful, smooth and enjoyable to shop.
 
 [![Say Hello!](https://img.shields.io/badge/Say_Hello!-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/aydan-abbasli)
-
-![Wave](https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif)
-
----
 
 *"The best storefront is one that feels simple to the customer, even when the code behind it is not."* ✨
 
