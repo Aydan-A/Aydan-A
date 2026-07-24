@@ -20,7 +20,6 @@ I turn Shopify ideas into revenue-ready stores through clean code, thoughtful UX
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![Shopify CLI](https://img.shields.io/badge/Shopify_CLI-008060?style=for-the-badge&logo=shopify&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-E44C30?style=for-the-badge&logo=git&logoColor=white)
 
 </div>
 
