@@ -4,7 +4,7 @@
 
 ### Shopify Front-End Developer 🌍
 
-I build complete Shopify storefronts from the initial idea to design, development, and launch through clean code, thoughtful UX, and engaging interactions.
+I build complete Shopify storefronts from initial idea through design, development, and launch with clean code, thoughtful UX, and engaging interactions.
 
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
 ![Liquid](https://img.shields.io/badge/Liquid-95BF47?style=for-the-badge&logo=shopify&logoColor=white)
