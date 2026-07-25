@@ -6,12 +6,6 @@
 
 I turn Shopify ideas into revenue-ready stores through clean code, thoughtful UX, and engaging interactions.
 
-</div>
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
 ![Liquid](https://img.shields.io/badge/Liquid-95BF47?style=for-the-badge&logo=shopify&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -21,15 +15,3 @@ I turn Shopify ideas into revenue-ready stores through clean code, thoughtful UX
 ![Shopify CLI](https://img.shields.io/badge/Shopify_CLI-008060?style=for-the-badge&logo=shopify&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-</div>
-
-## 🛍️ What I Do
-
-### 🛠️ Build
-Shopify Migrations · Themes from Scratch · Custom Features & Sections · Metafields & Metaobjects · API Integrations
-
-### 🎨 Design
-UX/UI Design · Figma to Shopify
-
-### 📈 Optimize
-Storefront Audits · Performance Optimization · Google Analytics
