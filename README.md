@@ -1,11 +1,8 @@
 <div align="center">
 
-# Hey there! I'm Aydan
+# Hey 🌍
 
-### Shopify Front-End Developer 🌍
 
-I build complete Shopify storefronts from initial idea through design, development, and launch <br/>
-with clean code, thoughtful UX, and engaging interactions.
 
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white)
 ![Liquid](https://img.shields.io/badge/Liquid-95BF47?style=for-the-badge&logo=shopify&logoColor=white)
